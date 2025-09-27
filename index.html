@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pastel Netflix Clone</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <!-- Navigation Bar -->
+        <header>
+            <nav class="navbar">
+                <div class="navbar__logo">
+                    <!-- Logo (can be replaced with your own) -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Logo">
+                </div>
+                <ul class="navbar__links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">My List</a></li>
+                    <li><a href="#">Search</a></li>
+                </ul>
+                <div class="navbar__auth">
+                    <button class="btn btn--login">Login</button>
+                    <button class="btn btn--signup">Sign Up</button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__bg">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="Featured Movie">
+                <div class="hero__overlay"></div>
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title">Featured Movie Title</h1>
+                <p class="hero__desc">A heartwarming story set in a pastel world. Enjoy the best entertainment, only on Pastel Netflix Clone.</p>
+                <div class="hero__buttons">
+                    <button class="btn btn--play">Play</button>
+                    <button class="btn btn--mylist">My List</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Movie Sliders -->
+        <main>
+            <!-- Popular Slider -->
+            <section class="slider">
+                <h2 class="slider__title">Popular</h2>
+                <div class="slider__row">
+                    <!-- Movie Cards -->
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/ffe0e9/333?text=Movie+1" alt="Movie 1" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 1</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/e0f7fa/333?text=Movie+2" alt="Movie 2" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 2</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/d1f7c4/333?text=Movie+3" alt="Movie 3" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 3</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/e0e7ff/333?text=Movie+4" alt="Movie 4" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 4</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trending Now Slider -->
+            <section class="slider">
+                <h2 class="slider__title">Trending Now</h2>
+                <div class="slider__row">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/ffd6e0/333?text=Movie+5" alt="Movie 5" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 5</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/c4f7d1/333?text=Movie+6" alt="Movie 6" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 6</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/f7e0ff/333?text=Movie+7" alt="Movie 7" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 7</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/e0fff7/333?text=Movie+8" alt="Movie 8" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 8</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Top Rated Slider -->
+            <section class="slider">
+                <h2 class="slider__title">Top Rated</h2>
+                <div class="slider__row">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/e0e7ff/333?text=Movie+9" alt="Movie 9" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 9</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/ffe0e9/333?text=Movie+10" alt="Movie 10" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 10</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/220x320/e0f7fa/333?text=Movie+11" alt="Movie 11" class="card__img" />
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <h3>Movie 11</h3>
+                                <span class="card__icon">&#9654;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer__links">
+                <a href="#">About</a>
+                <a href="#">Help</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer__copyright">
+                &copy; 2025 Pastel Netflix Clone. All rights reserved.
+            </div>
+        </footer>
+    </body>
+    </html>
